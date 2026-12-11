@@ -14,7 +14,7 @@ public class Main extends Application {
         Parent root = loader.load();
 
         Scene scene = new Scene(root, 1060, 680);
-        primaryStage.setTitle("DataStruct Studio - Estructuras de Datos en JavaFX");
+        primaryStage.setTitle("Grafillo - Estructuras de Datos en JavaFX");
         primaryStage.setMinWidth(900);
         primaryStage.setMinHeight(600);
         primaryStage.setScene(scene);

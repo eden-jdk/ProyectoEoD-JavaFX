@@ -193,3 +193,12 @@
 .combo-dark .list-cell:hover {
     -fx-background-color: #2563eb;
 }
+/* Color de iconos vectoriales en la barra lateral */
+.nav-icon {
+    -fx-stroke: #cbd5e1;
+}
+
+.nav-button:hover .nav-icon,
+.nav-button-active .nav-icon {
+    -fx-stroke: #ffffff;
+}

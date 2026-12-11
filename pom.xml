@@ -5,6 +5,7 @@
     <groupId>com.itess.eod</groupId>
     <artifactId>ProyectoFinal</artifactId>
     <version>1.0-SNAPSHOT</version>
+    <name>Grafillo</name>
 
     <properties>
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>

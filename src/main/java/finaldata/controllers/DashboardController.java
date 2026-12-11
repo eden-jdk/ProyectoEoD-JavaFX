@@ -70,10 +70,10 @@ public class DashboardController {
 }
 
     @FXML
-    public void mostrarOrdenamiento() {
-        actualizarBotonActivo(btnOrdenamiento);
-        cargarVista(crearVistaEnConstruccion("Módulo: Ordenamiento y Búsqueda", "Sprint 6: MergeSort, QuickSort y Búsqueda Binaria."));
-    }
+  public void mostrarOrdenamiento() {
+    actualizarBotonActivo(btnOrdenamiento);
+    cargarVistaFXML("/finaldata/OrdenamientoView.fxml");
+}
 
     private VBox crearVistaEnConstruccion(String titulo, String descripcion) {
         VBox box = new VBox(12);

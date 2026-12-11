@@ -9,4 +9,5 @@ module finaldata {
     exports finaldata.controllers;
     exports finaldata.services;
     exports net.datastructures;
+    exports dsaj.sorting;
 }
