@@ -65,9 +65,9 @@ public class DashboardController {
 }
     @FXML
     public void mostrarGrafos() {
-        actualizarBotonActivo(btnGrafos);
-        cargarVista(crearVistaEnConstruccion("Módulo: Grafos", "Sprint 5: Construcción visual de Grafos, BFS, DFS y rutas."));
-    }
+    actualizarBotonActivo(btnGrafos);
+    cargarVistaFXML("/finaldata/GrafosView.fxml");
+}
 
     @FXML
     public void mostrarOrdenamiento() {

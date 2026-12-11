@@ -13,6 +13,7 @@ net\datastructures\AbstractMap$MapEntry.class
 net\datastructures\HeapAdaptablePriorityQueue$AdaptablePQEntry.class
 net\datastructures\SinglyLinkedList$Node.class
 net\datastructures\UnsortedTableMap$EntryIterable.class
+finaldata\services\GrafoService$ResultadoRuta.class
 net\datastructures\RBTreeMap.class
 net\datastructures\TreeMap.class
 net\datastructures\AdjacencyMapGraph$InnerVertex.class
@@ -37,6 +38,7 @@ net\datastructures\ChainHashMap.class
 net\datastructures\ArrayList$ArrayIterator.class
 net\datastructures\LinkedPositionalList.class
 net\datastructures\DefaultComparator.class
+finaldata\controllers\GrafosController.class
 net\datastructures\UnsortedTableMap$EntryIterator.class
 finaldata\services\LinealesService.class
 net\datastructures\Partition$Locator.class
@@ -80,3 +82,4 @@ net\datastructures\SplayTreeMap.class
 net\datastructures\UnsortedPriorityQueue.class
 net\datastructures\AbstractPriorityQueue.class
 net\datastructures\Position.class
+finaldata\services\GrafoService.class
