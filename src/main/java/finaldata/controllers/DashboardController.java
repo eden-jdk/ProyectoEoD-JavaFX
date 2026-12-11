@@ -63,7 +63,6 @@ public class DashboardController {
     actualizarBotonActivo(btnArboles);
     cargarVistaFXML("/finaldata/ArbolesView.fxml");
 }
-
     @FXML
     public void mostrarGrafos() {
         actualizarBotonActivo(btnGrafos);
