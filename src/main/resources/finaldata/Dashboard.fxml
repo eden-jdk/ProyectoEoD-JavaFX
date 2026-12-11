@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.Separator?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.ColumnConstraints?>
+<?import javafx.scene.layout.GridPane?>
+<?import javafx.scene.layout.Region?>
+<?import javafx.scene.layout.RowConstraints?>
+<?import javafx.scene.layout.StackPane?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.shape.Circle?>
+
+<BorderPane prefHeight="680.0" prefWidth="1060.0" stylesheets="@styles.css"
+            xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="finaldata.controllers.DashboardController">
+
+    <left>
+        <VBox prefWidth="250.0" styleClass="sidebar">
+            <VBox spacing="6.0">
+                <Circle fill="#2563eb" radius="18.0" />
+                <Label styleClass="brand-title" text="DataStruct Studio" />
+                <Label styleClass="brand-subtitle" text="ITESS • Ing. en TICs (TI-302)" />
+            </VBox>
+
+            <Separator opacity="0.2">
+                <VBox.margin>
+                    <Insets bottom="8.0" top="8.0" />
+                </VBox.margin>
+            </Separator>
+
+            <Button fx:id="btnInicio" onAction="#mostrarInicio" styleClass="nav-button, nav-button-active" text="🏠  Pantalla de Inicio" />
+            <Button fx:id="btnLineales" onAction="#mostrarLineales" styleClass="nav-button" text="📚  Estructuras Lineales" />
+            <Button fx:id="btnArboles" onAction="#mostrarArboles" styleClass="nav-button" text="🌳  Árboles" />
+            <Button fx:id="btnGrafos" onAction="#mostrarGrafos" styleClass="nav-button" text="🕸️  Grafos" />
+            <Button fx:id="btnOrdenamiento" onAction="#mostrarOrdenamiento" styleClass="nav-button" text="🔍  Ordenamiento y Búsqueda" />
+
+            <Region VBox.vgrow="ALWAYS" />
+
+            <Label styleClass="brand-subtitle" text="Librería: net.datastructures (6ª ed.)" wrapText="true" />
+        </VBox>
+    </left>
+
+    <center>
+        <StackPane fx:id="contenedorCentral" styleClass="content-area">
+            <VBox fx:id="vistaInicio" spacing="24.0">
+                <VBox spacing="6.0">
+                    <Label styleClass="page-title" text="Plataforma de Estructuras y Organización de Datos" />
+                    <Label styleClass="page-subtitle" text="Selecciona un módulo para interactuar con las implementaciones de Goodrich, Tamassia y Goldwasser." />
+                </VBox>
+
+                <GridPane hgap="20.0" vgap="20.0">
+                    <columnConstraints>
+                        <ColumnConstraints percentWidth="50.0" />
+                        <ColumnConstraints percentWidth="50.0" />
+                    </columnConstraints>
+                    <rowConstraints>
+                        <RowConstraints percentHeight="50.0" />
+                        <RowConstraints percentHeight="50.0" />
+                    </rowConstraints>
+
+                    <VBox onMouseClicked="#mostrarLineales" styleClass="module-card" GridPane.columnIndex="0" GridPane.rowIndex="0">
+                        <Label styleClass="card-title" text="Estructuras Lineales" />
+                        <Label styleClass="card-desc" text="Manipulación secuencial mediante Pilas (LIFO), Colas (FIFO) y Listas Posicionales." wrapText="true" />
+                        <Region VBox.vgrow="ALWAYS" />
+                        <Button onAction="#mostrarLineales" styleClass="primary-button" text="Abrir módulo →" />
+                    </VBox>
+
+                    <VBox onMouseClicked="#mostrarArboles" styleClass="module-card" GridPane.columnIndex="1" GridPane.rowIndex="0">
+                        <Label styleClass="card-title" text="Árboles" />
+                        <Label styleClass="card-desc" text="Estructuras jerárquicas acíclicas, árboles binarios y recorridos Preorden, Inorden y Postorden." wrapText="true" />
+                        <Region VBox.vgrow="ALWAYS" />
+                        <Button onAction="#mostrarArboles" styleClass="primary-button" text="Abrir módulo →" />
+                    </VBox>
+
+                    <VBox onMouseClicked="#mostrarGrafos" styleClass="module-card" GridPane.columnIndex="0" GridPane.rowIndex="1">
+                        <Label styleClass="card-title" text="Grafos" />
+                        <Label styleClass="card-desc" text="Modelado de redes G=(V,E), vértices, aristas ponderadas, recorridos BFS/DFS y rutas." wrapText="true" />
+                        <Region VBox.vgrow="ALWAYS" />
+                        <Button onAction="#mostrarGrafos" styleClass="primary-button" text="Abrir módulo →" />
+                    </VBox>
+
+                    <VBox onMouseClicked="#mostrarOrdenamiento" styleClass="module-card" GridPane.columnIndex="1" GridPane.rowIndex="1">
+                        <Label styleClass="card-title" text="Ordenamiento y Búsqueda" />
+                        <Label styleClass="card-desc" text="Ejecución y análisis de algoritmos MergeSort, QuickSort y Búsqueda Binaria." wrapText="true" />
+                        <Region VBox.vgrow="ALWAYS" />
+                        <Button onAction="#mostrarOrdenamiento" styleClass="primary-button" text="Abrir módulo →" />
+                    </VBox>
+                </GridPane>
+            </VBox>
+        </StackPane>
+    </center>
+</BorderPane>

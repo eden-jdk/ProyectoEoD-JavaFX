@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.ScrollPane?>
+<?import javafx.scene.control.Tab?>
+<?import javafx.scene.control.TabPane?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+
+<VBox spacing="18.0" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="finaldata.controllers.LinealesController">
+
+    <VBox spacing="4.0">
+        <Label styleClass="page-title" text="Estructuras de Datos Lineales" />
+        <Label styleClass="page-subtitle" text="Implementaciones secuenciales de net.datastructures: LinkedStack, LinkedQueue y LinkedPositionalList." />
+    </VBox>
+
+    <TabPane tabClosingPolicy="UNAVAILABLE" VBox.vgrow="ALWAYS">
+        <!-- PESTAÑA 1: PILA (STACK) -->
+        <Tab text="Pila (Stack - LIFO)">
+            <VBox spacing="16.0" styleClass="panel-box">
+                <HBox alignment="CENTER_LEFT" spacing="10.0">
+                    <TextField fx:id="txtPila" prefWidth="220.0" promptText="Valor a apilar (ej. Nodo A)" styleClass="input-field" />
+                    <Button onAction="#accionPush" styleClass="primary-button" text="Push (Insertar)" />
+                    <Button onAction="#accionPop" styleClass="secondary-button" text="Pop (Extraer)" />
+                    <Button onAction="#accionTop" styleClass="secondary-button" text="Top (Consultar)" />
+                    <Button onAction="#accionLimpiarPila" styleClass="danger-button" text="Vaciar" />
+                </HBox>
+
+                <Label fx:id="lblEstadoPila" styleClass="status-badge" text="Estado: Pila vacía (Tamaño: 0)" />
+
+                <ScrollPane fitToWidth="true" styleClass="canvas-scroll" VBox.vgrow="ALWAYS">
+                    <VBox fx:id="contenedorVisualPila" alignment="TOP_CENTER" spacing="8.0">
+                        <padding><Insets bottom="16.0" left="16.0" right="16.0" top="16.0" /></padding>
+                    </VBox>
+                </ScrollPane>
+            </VBox>
+        </Tab>
+
+        <!-- PESTAÑA 2: COLA (QUEUE) -->
+        <Tab text="Cola (Queue - FIFO)">
+            <VBox spacing="16.0" styleClass="panel-box">
+                <HBox alignment="CENTER_LEFT" spacing="10.0">
+                    <TextField fx:id="txtCola" prefWidth="220.0" promptText="Valor a encolar (ej. Turno 1)" styleClass="input-field" />
+                    <Button onAction="#accionEnqueue" styleClass="primary-button" text="Enqueue (Encolar)" />
+                    <Button onAction="#accionDequeue" styleClass="secondary-button" text="Dequeue (Atender)" />
+                    <Button onAction="#accionFirst" styleClass="secondary-button" text="First (Frente)" />
+                    <Button onAction="#accionLimpiarCola" styleClass="danger-button" text="Vaciar" />
+                </HBox>
+
+                <Label fx:id="lblEstadoCola" styleClass="status-badge" text="Estado: Cola vacía (Tamaño: 0)" />
+
+                <ScrollPane fitToHeight="true" styleClass="canvas-scroll" VBox.vgrow="ALWAYS">
+                    <HBox fx:id="contenedorVisualCola" alignment="CENTER_LEFT" spacing="10.0">
+                        <padding><Insets bottom="16.0" left="16.0" right="16.0" top="16.0" /></padding>
+                    </HBox>
+                </ScrollPane>
+            </VBox>
+        </Tab>
+
+        <!-- PESTAÑA 3: LISTA POSICIONAL -->
+        <Tab text="Lista Posicional (PositionalList)">
+            <VBox spacing="16.0" styleClass="panel-box">
+                <HBox alignment="CENTER_LEFT" spacing="10.0">
+                    <TextField fx:id="txtLista" prefWidth="220.0" promptText="Valor del nodo" styleClass="input-field" />
+                    <Button onAction="#accionAddFirst" styleClass="primary-button" text="AddFirst (Inicio)" />
+                    <Button onAction="#accionAddLast" styleClass="primary-button" text="AddLast (Final)" />
+                    <Button onAction="#accionRemoveFirst" styleClass="secondary-button" text="RemoveFirst" />
+                    <Button onAction="#accionRemoveLast" styleClass="secondary-button" text="RemoveLast" />
+                    <Button onAction="#accionLimpiarLista" styleClass="danger-button" text="Vaciar" />
+                </HBox>
+
+                <Label fx:id="lblEstadoLista" styleClass="status-badge" text="Estado: Lista vacía (Tamaño: 0)" />
+
+                <ScrollPane fitToHeight="true" styleClass="canvas-scroll" VBox.vgrow="ALWAYS">
+                    <HBox fx:id="contenedorVisualLista" alignment="CENTER_LEFT" spacing="10.0">
+                        <padding><Insets bottom="16.0" left="16.0" right="16.0" top="16.0" /></padding>
+                    </HBox>
+                </ScrollPane>
+            </VBox>
+        </Tab>
+    </TabPane>
+</VBox>

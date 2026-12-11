@@ -31,11 +31,13 @@ net\datastructures\BinaryTree.class
 net\datastructures\AbstractTree.class
 net\datastructures\AbstractTree$ElementIterator.class
 net\datastructures\CircularlyLinkedList$Node.class
+finaldata\controllers\DashboardController.class
 net\datastructures\ChainHashMap.class
 net\datastructures\ArrayList$ArrayIterator.class
 net\datastructures\LinkedPositionalList.class
 net\datastructures\DefaultComparator.class
 net\datastructures\UnsortedTableMap$EntryIterator.class
+finaldata\services\LinealesService.class
 net\datastructures\Partition$Locator.class
 net\datastructures\CircularQueue.class
 net\datastructures\Edge.class
@@ -50,6 +52,7 @@ net\datastructures\DoublyLinkedList.class
 net\datastructures\ProbeHashMap.class
 net\datastructures\Queue.class
 net\datastructures\UnsortedTableMap.class
+finaldata\controllers\LinealesController.class
 module-info.class
 net\datastructures\Entry.class
 net\datastructures\LinkedCircularQueue.class
