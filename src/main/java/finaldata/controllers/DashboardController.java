@@ -59,10 +59,10 @@ public class DashboardController {
 }
 
     @FXML
-    public void mostrarArboles() {
-        actualizarBotonActivo(btnArboles);
-        cargarVista(crearVistaEnConstruccion("Módulo: Árboles", "Sprint 4: Árbol Binario y recorridos Preorden, Inorden y Postorden."));
-    }
+   public void mostrarArboles() {
+    actualizarBotonActivo(btnArboles);
+    cargarVistaFXML("/finaldata/ArbolesView.fxml");
+}
 
     @FXML
     public void mostrarGrafos() {
